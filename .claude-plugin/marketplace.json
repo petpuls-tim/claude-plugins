@@ -1,0 +1,14 @@
+{
+  "name": "petpuls",
+  "owner": {
+    "name": "PetPuls Lab"
+  },
+  "description": "PetPuls 팀용 Claude Code 플러그인",
+  "plugins": [
+    {
+      "name": "petpuls-dev",
+      "source": "./plugins/petpuls-dev",
+      "description": "PetPuls 팀 개발 절차 스킬"
+    }
+  ]
+}

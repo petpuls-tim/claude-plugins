@@ -1,0 +1,6 @@
+{
+  "name": "petpuls-dev",
+  "description": "PetPuls 팀 개발 절차: 신규, 개선, 수정, 적응, 정비 (oh-my-claudecode 필요)",
+  "version": "0.1.0",
+  "author": { "name": "PetPuls Lab" }
+}
